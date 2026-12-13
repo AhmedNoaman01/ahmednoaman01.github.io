@@ -329,12 +329,12 @@ html[data-theme="light"] .site-header { border-bottom-color: var(--line); }
 html[data-theme="light"] .portrait-cutout {
   filter: none;
   -webkit-mask-image:
-    linear-gradient(180deg, #000 0%, #000 44%, rgba(0, 0, 0, 0) 63%),
-    linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000 8%, #000 92%, rgba(0, 0, 0, 0) 100%);
+    linear-gradient(180deg, #000 0%, #000 86%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000 3%, #000 97%, rgba(0, 0, 0, 0) 100%);
   -webkit-mask-composite: source-in;
   mask-image:
-    linear-gradient(180deg, #000 0%, #000 44%, rgba(0, 0, 0, 0) 63%),
-    linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000 8%, #000 92%, rgba(0, 0, 0, 0) 100%);
+    linear-gradient(180deg, #000 0%, #000 86%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0) 0%, #000 3%, #000 97%, rgba(0, 0, 0, 0) 100%);
   mask-composite: intersect;
 }
 html[data-theme="light"] .portrait-slot::before {
@@ -603,6 +603,12 @@ html[data-theme="light"] .btn-primary:hover { background: #d8ff6a; }
 .edu-card h3 { font-size: 1.2rem; }
 .edu-meta { font-family: var(--mono); font-size: 11.5px; color: var(--muted); margin-top: 8px; }
 .edu-note { color: var(--paper-dim); margin-top: 12px; font-size: 14.5px; }
+.edu-cw-label {
+  font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--muted); margin-top: 18px;
+}
+.edu-chips { margin-top: 16px; gap: 6px; }
+.edu-chips li { padding: 4px 9px; font-size: 10.5px; }
 .plain { display: grid; gap: 10px; margin-top: 4px; }
 .plain li {
   display: flex; justify-content: space-between; gap: 16px;
