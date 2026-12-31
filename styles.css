@@ -525,6 +525,9 @@ html[data-theme="light"] .btn-primary:hover { background: #d8ff6a; }
 }
 .project-link:hover { border-color: var(--accent-text); color: var(--accent-text); }
 
+.project-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.project-links .project-link { margin-top: 0; }
+
 .shot { margin: 0; }
 .shot img {
   width: 100%; height: auto;
